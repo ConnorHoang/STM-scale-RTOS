@@ -17,7 +17,7 @@ Connor Honag
 
 ## Project Choice
 For this mini-project, I chose to refactor our STM-based Scale midterm into a FreeRTOS-based project. I chose to limit the scope to a single board as I only had ready access to a single microcontroller, and I wanted to focus mainly on RTOS implementaion, as opposed to the logistics of borrowing another device. I made sure to retain the following aspects of the project to further my understanding of how RTOS works with each:
-* **Data Acquisition & Processing:** 5 kHz hardware-triggered ADC sampling into a 16-sample circular DMA buffer, processed in 8-sample halves (625 Hz), along with an asynchronous EXTI interrupt for the local tare button (`PC13`).
+* **Data Acquisition & Processing:** 
 * **UART Telemetry:** Periodic 100 Hz CSV formatting and transmission over `USART2` for live visualization on a laptop.
 * **Physical Display:** Periodic 2 Hz I2C updates to the 7-segment display (`I2C1`).
 
