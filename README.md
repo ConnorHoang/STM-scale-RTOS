@@ -17,17 +17,19 @@ Connor Honag
 
 ## Project Choice
 For this mini-project, I chose to refactor our STM-based Scale midterm into a FreeRTOS-based project. I chose to limit the scope to a single board as I only had ready access to a single microcontroller, and I wanted to focus mainly on RTOS implementaion, as opposed to the logistics of borrowing another device. I made sure to retain the following aspects of the project to further my understanding of how RTOS works with each:
-* **Data Acquisition & Processing:** 
-* **UART Telemetry:** Periodic 100 Hz CSV formatting and transmission over `USART2` for live visualization on a laptop.
-* **Physical Display:** Periodic 2 Hz I2C updates to the 7-segment display (`I2C1`).
+* **Data Acquisition & Processing:** From force sensor
+* **Processing of data:** After acquiring it and before sending to displays
+* **Task scheduling::** With FreeRTOS
+* **Implementation of 1+ inter-task communication:** Including data from sensor to display
+* **Incorporation of thread safe techniques:** Mainly across communication protocols
+* **Maintenance of intended system function:**  Core of project hasn't changed
 
 In the original bare-metal design, coordinating these rates required dedicated software-flag timers (`TIM2` and `TIM3`), volatile flags polled inside `while(1)`, and the avoidance of blocking peripherals to mitigate conflicts. Refactoring this system with FreeRTOS allows each subsystem to run in its own task with deterministic timing without interfering with other tasks.
 
 ---
 
 ## Architecture Diagram
-<!-- TODO: Insert RTOS architecture diagram showing ISRs (ADC1 DMA, PC13 EXTI), tasks (processTask, uartTask, displayTask), RTOS mechanisms (Thread Flags, scaleDataMutex), and data flow. -->
-
+![System Architecture Diagram](<Screenshot from 2026-11-30 14-51-36.png>)
 ---
 
 ## Design Decisions
