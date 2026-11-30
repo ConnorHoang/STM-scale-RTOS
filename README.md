@@ -11,7 +11,6 @@ Connor Honag
 
 ## Demo Video & Code
 * **Demo Video:** <!-- TODO: Insert video link -->
-* **GitHub Repository:** <!-- TODO: Insert GitHub link -->
 
 ---
 
