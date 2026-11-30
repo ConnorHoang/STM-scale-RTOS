@@ -10,7 +10,7 @@ I chose to refactor my midterm project as it handled multiple ___ with different
 Connor Honag
 
 ## Demo Video & Code
-* **Demo Video:** <!-- TODO: Insert video link -->
+* **Demo Video:** [Demo Video](img-3576_dIyswpcM.mp4)
 
 ---
 
